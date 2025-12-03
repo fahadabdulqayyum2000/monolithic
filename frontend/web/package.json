@@ -1,0 +1,15 @@
+{
+  "name": "@project/web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web frontend application",
+  "scripts": {
+    "dev": "echo 'Web dev server - configure your framework here'",
+    "build": "echo 'Web build - configure your build process here'",
+    "test": "echo 'Web tests - configure your test runner here'",
+    "lint": "echo 'Web linting - configure your linter here'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+

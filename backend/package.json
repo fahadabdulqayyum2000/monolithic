@@ -1,0 +1,17 @@
+{
+  "name": "@project/backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend API and services",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "echo 'Backend dev server - configure your framework here (Express, NestJS, etc.)'",
+    "build": "echo 'Backend build - configure your build process here'",
+    "start": "echo 'Backend start - configure your production start script here'",
+    "test": "echo 'Backend tests - configure your test runner here'",
+    "lint": "echo 'Backend linting - configure your linter here'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+

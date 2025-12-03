@@ -1,0 +1,15 @@
+{
+  "name": "@project/mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile application",
+  "scripts": {
+    "dev": "echo 'Mobile dev server - configure React Native/Flutter/etc here'",
+    "build": "echo 'Mobile build - configure your build process here'",
+    "test": "echo 'Mobile tests - configure your test runner here'",
+    "lint": "echo 'Mobile linting - configure your linter here'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+

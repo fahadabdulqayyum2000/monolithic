@@ -1,0 +1,14 @@
+{
+  "name": "@project/infrastructure",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Infrastructure as Code configurations",
+  "scripts": {
+    "deploy": "echo 'Infrastructure deployment - configure Terraform/CloudFormation/etc here'",
+    "plan": "echo 'Infrastructure plan - configure your IaC tool here'",
+    "validate": "echo 'Infrastructure validation - configure your validation here'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+

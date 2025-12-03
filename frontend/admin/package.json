@@ -1,0 +1,15 @@
+{
+  "name": "@project/admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Admin dashboard application",
+  "scripts": {
+    "dev": "echo 'Admin dev server - configure your framework here'",
+    "build": "echo 'Admin build - configure your build process here'",
+    "test": "echo 'Admin tests - configure your test runner here'",
+    "lint": "echo 'Admin linting - configure your linter here'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
+
